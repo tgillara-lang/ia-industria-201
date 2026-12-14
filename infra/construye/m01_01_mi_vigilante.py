@@ -35,6 +35,7 @@ cliente.disconnect()
 print(f"registros recibidos en {DURACION_S} s: {len(recibidos)}")
 print("primer registro:", json.dumps(recibidos[0][1], ensure_ascii=False))
 
+
 # --- PASO 3: leer los campos de cada registro ----------------------------------
 print("pieza  secuencia  tiempo_ciclo_s")
 for _, registro in recibidos[:3]:                # los tres primeros; el _ es la hora de llegada, que aquí no usas
@@ -53,6 +54,7 @@ for (_, anterior), (_, actual) in zip(recibidos, recibidos[1:]):     # cada regi
         print(f"REINICIO: después de {anterior['pieza_id']} llega {actual['pieza_id']}")
 print(f"huecos={huecos} reinicios={reinicios}")
 
+
 # --- PASO 5: distinguir una parada de una pérdida ------------------------------
 paradas = 0
 for (llegada_ant, anterior), (llegada, actual) in zip(recibidos, recibidos[1:]):
@@ -61,6 +63,7 @@ for (llegada_ant, anterior), (llegada, actual) in zip(recibidos, recibidos[1:]):
         paradas += 1
         print(f"PARADA de {silencio:.1f} s antes de {actual['pieza_id']} (sin carcasas perdidas)")
 print(f"paradas={paradas}")
+
 
 # --- PASO 6: conciliar lo fabricado con lo recibido ----------------------------
 fabricadas = recibidos[-1][1]["secuencia"] - recibidos[0][1]["secuencia"] + 1
