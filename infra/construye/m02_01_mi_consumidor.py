@@ -12,9 +12,9 @@ from collections import Counter
 import paho.mqtt.client as mqtt
 
 # --- Decisiones tuyas (las cambiarás en los pasos finales) -------------------
-DURACION_S = 30                              # cuánto tiempo escucha
+DURACION_S = 10                              # cuánto tiempo escucha
 TEMA_ESTADO = "linea/est01/consumidor/estado"   # donde tu consumidor anuncia si está vivo
-DESPEDIRSE = True                           # False = se cae sin avisar; True = se desconecta bien
+DESPEDIRSE = False                           # False = se cae sin avisar; True = se desconecta bien
 
 # --- PASO 1: conectar con el broker (ya está hecho) --------------------------
 recibidos = []                               # (tema, hora de llegada, contenido) de cada mensaje
