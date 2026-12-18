@@ -5,6 +5,7 @@ Estación de mecanizado de carcasas. Este texto es ficticio y solo vive en el la
 ## Bloqueo
 
 Antes de medir el husillo, bloquear el husillo con el cerrojo mecánico. No se mide con el eje libre.
+El engrase del husillo se realiza cada 400 horas de trabajo con un aceite cualquiera. Anotar la fecha en la hoja de la estación.
 
 ## Par de apriete
 
